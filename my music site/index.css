@@ -1,0 +1,135 @@
+
+body {
+    background-color: #181818;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.logo {
+    color: red;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Search bar */
+.search {
+    width: 300px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #222;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+.sidebar a:hover {
+    background-color: #444;
+}
+
+/* Main content */
+.main {
+    padding: 25px;
+}
+
+.main h2 {
+    margin-bottom: 10px;
+}
+
+.main p {
+    color: #aaa;
+}
+
+/* Music cards */
+.music {
+    background-color: #292929;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.music img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.music h5 {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.music p {
+    color: #aaa;
+}
+
+/* Play button */
+.music button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 7px 20px;
+    border-radius: 20px;
+}
+
+.music button:hover {
+    background-color: darkred;
+}
+
+/* Album section */
+.album-heading {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Bottom music player */
+.player {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid #444;
+    z-index: 100;
+}
+
+/* Mobile screen */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        height: auto;
+        padding: 10px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 8px;
+    }
+
+    .search {
+        width: 180px;
+    }
+
+    .main {
+        padding: 15px;
+    }
+
+    .player {
+        padding: 10px;
+    }
+
+}
